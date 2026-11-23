@@ -3,4 +3,9 @@
   
 ## link naar externe webpagina  
 [hoeast](https://www.hoeast.be)  
-<https://www.howest.be>
+<https://www.howest.be>  
+
+## link naar andere pagina  
+[[home]]
+  
+[[images]]
