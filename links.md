@@ -3,4 +3,4 @@
   
 ## link naar externe webpagina  
 [hoeast](https://www.hoeast.be)  
-<link zonder tekst>
+<https://www.howest.be>
