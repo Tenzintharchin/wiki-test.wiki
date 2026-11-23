@@ -6,6 +6,6 @@
 <https://www.howest.be>  
 
 ## link naar andere pagina  
-[[homepage[home]]
+[[homepage[Home]]
   
-[[images]]
+[[images#hoe-voeg-ik-images-toe]]
