@@ -6,6 +6,6 @@
 <https://www.howest.be>  
 
 ## link naar andere pagina  
-[[home]]
+[[homepage[home]]]
   
 [[images]]
