@@ -8,4 +8,4 @@
 ## link naar andere pagina  
 [[homepage[Home]]
   
-[[images#hoe-voeg-ik-images-toe]]
+[[images#hoe-voeg-ik-images-toe-aan-mij-wiki]]
